@@ -73,7 +73,7 @@ MP3zero checks for updates once a day (Settings → Updates; you can turn it off
 | Internet | Only to check for and download updates |
 
 ### Privacy
-MP3zero works on your PC. It has no account, no advertising, no analytics, no telemetry and no crash upload, and it never uploads your audio files or their contents. It connects to the internet only to check for and download its own updates from GitHub, and you can turn the automatic check off. Read the full [privacy policy](legal/en/PRIVACY_POLICY.md).
+MP3zero works on your PC. It has no account, no advertising, no analytics, no telemetry and no crash upload, and it never uploads your audio files or their contents. It connects to the internet only to check for and download its own updates from GitHub, and you can turn the automatic check off. Read the full [privacy policy](legal/en/PRIVACY_POLICY.md), also online at [z3yim.github.io/mp3zero/privacy-policy.html](https://z3yim.github.io/mp3zero/privacy-policy.html).
 
 ### Legal disclaimer
 MP3zero is free software provided "as is" and "as available", without warranties of any kind, express or implied, including merchantability, fitness for a particular purpose and non-infringement, to the extent the law allows.
@@ -129,7 +129,7 @@ MP3zero is free: no price, no ads, no subscriptions. Copyright © 2026 ZLM Softw
 | الإنترنت | للتحقق من التحديثات وتنزيلها فقط |
 
 ### الخصوصية
-يعمل MP3zero على جهازك، بلا حساب ولا إعلانات ولا تحليلات ولا قياس عن بُعد ولا رفع لتقارير الأعطال، ولا يرفع ملفاتك الصوتية أو محتواها أبداً. لا يتصل بالإنترنت إلا للتحقق من تحديثاته وتنزيلها من GitHub، ويمكنك إيقاف التحقق التلقائي. اقرأ [سياسة الخصوصية](legal/ar/PRIVACY_POLICY.md) كاملة.
+يعمل MP3zero على جهازك، بلا حساب ولا إعلانات ولا تحليلات ولا قياس عن بُعد ولا رفع لتقارير الأعطال، ولا يرفع ملفاتك الصوتية أو محتواها أبداً. لا يتصل بالإنترنت إلا للتحقق من تحديثاته وتنزيلها من GitHub، ويمكنك إيقاف التحقق التلقائي. اقرأ [سياسة الخصوصية](legal/ar/PRIVACY_POLICY.md) كاملة، وهي منشورة أيضاً على [z3yim.github.io/mp3zero/privacy-policy.html](https://z3yim.github.io/mp3zero/privacy-policy.html#ar).
 
 ### إخلاء المسؤولية القانونية
 MP3zero برنامج مجاني يُقدَّم "كما هو" و"حسب التوفر" دون أي ضمانات صريحة أو ضمنية، بما فيها ضمانات القابلية للتسويق والملاءمة لغرض معين وعدم التعدي، وذلك في الحدود التي يسمح بها القانون.
