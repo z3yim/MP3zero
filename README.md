@@ -13,7 +13,7 @@
 [![Windows](https://img.shields.io/badge/Windows-10_%7C_11_x64-0078D4?style=flat-square&logo=windows&logoColor=white)](#requirements)
 [![Updates](https://img.shields.io/badge/updates-signed_%2B_SHA--256-2EA44F?style=flat-square)](#security)
 
-[![Download](https://img.shields.io/badge/⬇_Download_for_Windows-2.0.1-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/MP3zero/releases/download/v2.0.1/MP3zero-Setup-2.0.1.exe)
+[![Download](https://img.shields.io/badge/⬇_Download_for_Windows-2.0.2-0E7C86?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/z3yim/MP3zero/releases/download/v2.0.2/MP3zero-Setup-2.0.2.exe)
 
 [English](#english) · [العربية](#arabic) · [Security](#security)
 
@@ -53,7 +53,7 @@ MP3zero removes covers, tags, lyrics and hidden metadata from MP3, FLAC, WAV and
 | ![Privacy policy inside the app](docs/screenshots/legal-en.png)<br>Privacy policy inside the app | ![سياسة الخصوصية داخل التطبيق](docs/screenshots/legal-ar.png)<br>سياسة الخصوصية داخل التطبيق |
 
 ### ⬇️ Install (new users)
-1. Download [MP3zero-Setup-2.0.1.exe](https://github.com/z3yim/MP3zero/releases/download/v2.0.1/MP3zero-Setup-2.0.1.exe).
+1. Download [MP3zero-Setup-2.0.2.exe](https://github.com/z3yim/MP3zero/releases/download/v2.0.2/MP3zero-Setup-2.0.2.exe).
 2. Run it and choose **Install**. It installs for your Windows account only, in `%LOCALAPPDATA%\Programs\MP3zero`, and needs no administrator rights.
 3. Right-click audio files or folders and choose **MP3zero** (on Windows 11 under **Show more options**), or open MP3zero from the Start menu.
 
@@ -110,7 +110,7 @@ MP3zero is free: no price, no ads, no subscriptions. Copyright © 2026 ZLM Softw
 الصور في جدول القسم الإنجليزي أعلاه، بالعربية والإنجليزية جنباً إلى جنب.
 
 ### ⬇️ التثبيت للمستخدم الجديد
-1. نزّل [MP3zero-Setup-2.0.1.exe](https://github.com/z3yim/MP3zero/releases/download/v2.0.1/MP3zero-Setup-2.0.1.exe).
+1. نزّل [MP3zero-Setup-2.0.2.exe](https://github.com/z3yim/MP3zero/releases/download/v2.0.2/MP3zero-Setup-2.0.2.exe).
 2. شغّله واختر **تثبيت**. يُثبَّت لحسابك في Windows فقط، في المجلد `%LOCALAPPDATA%\Programs\MP3zero`، ولا يحتاج صلاحيات المسؤول.
 3. انقر بزر الفأرة الأيمن على الملفات الصوتية أو المجلدات واختر **MP3zero** (في Windows 11 ضمن **عرض المزيد من الخيارات**)، أو افتح MP3zero من قائمة ابدأ.
 
@@ -153,7 +153,7 @@ MP3zero مجاني: بلا سعر ولا إعلانات ولا اشتراكات.
 - **Signed updates:** every release has `MP3zero-Setup-<version>.exe.zlmsig`, an ECDSA P-256 signature (key `zlm-update-2026-01`, app id `ZLM.MP3zero`) over the setup's SHA-256. The in-app updater installs nothing without a valid signature and a matching SHA-256, and never installs an older version.
 - **Check a download yourself** in PowerShell; the result must equal the SHA-256 on the [release page](https://github.com/z3yim/MP3zero/releases/latest):
   ```powershell
-  Get-FileHash .\MP3zero-Setup-2.0.1.exe -Algorithm SHA256
+  Get-FileHash .\MP3zero-Setup-2.0.2.exe -Algorithm SHA256
   ```
 - **No telemetry, no uploads:** the only network use is the update check and download, over HTTPS to GitHub.
 - **Report a vulnerability privately:** [security policy](https://github.com/z3yim/.github/blob/main/SECURITY.md).
